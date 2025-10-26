@@ -4,7 +4,7 @@ from sqlalchemy.ext.declarative import declarative_base
 Base = declarative_base()
 
 class Cliente(Base):
-    _tablename_ = 'clientes'
+    __tablename__ = 'clientes'
     id_cliente = Column(Integer, primary_key=True)
     rut_cliente = Column(String(12), unique=True, nullable=False)
     nombre_cliente = Column(String(50), nullable=False)

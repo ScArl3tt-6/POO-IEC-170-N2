@@ -4,7 +4,7 @@ from sqlalchemy.ext.declarative import declarative_base
 Base = declarative_base()
 
 class Pago(Base):
-    _tablename_ = 'pagos'
+    __tablename__ = 'pagos'
     id_pago = Column(Integer, primary_key=True)
     id_pedido = Column(Integer, ForeignKey('pedidos.id_pedido'), nullable=False)
     monto_pago = Column(Float, nullable=False)

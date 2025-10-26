@@ -4,7 +4,7 @@ from sqlalchemy.ext.declarative import declarative_base
 Base = declarative_base()
 
 class Producto(Base):
-    _tablename_ = 'productos'
+    __tablename__ = 'productos'
     id_producto = Column(Integer, primary_key=True)
     nombre_producto = Column(String(50), nullable=False)
     precio_producto = Column(Float, nullable=False)
